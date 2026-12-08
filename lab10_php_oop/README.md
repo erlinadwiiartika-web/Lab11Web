@@ -74,9 +74,3 @@ CREATE TABLE users (
 ## Akun Uji
 - **User Biasa:** `erlina@example.com` (Role: `user`) — *Password disimpan sebagai hash Bcrypt (`$2y$...`).*
 - **Admin:** `admin@example.com` (Role: `admin`) — *Diatur melalui phpMyAdmin: `UPDATE users SET role = 'admin' WHERE email = 'admin@example.com';`*
-
-## Langkah Menjalankan Aplikasi
-1. Ekstrak folder `lab10_php_oop` ke dalam `htdocs` (XAMPP) atau `www` (Laragon).
-2. Jalankan **Apache** dan **MySQL**.
-3. Import `database.sql` ke database `latihan_oop` melalui phpMyAdmin.
-4. Buka `http://localhost/lab10_php_oop/auth/login`.
